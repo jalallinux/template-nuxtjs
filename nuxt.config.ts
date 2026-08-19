@@ -3,6 +3,10 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-12-21',
   devtools: { enabled: true },
 
+  build: {
+    transpile: ['@vuetify/v0'],
+  },
+
   // ssr: false,
   modules: ['@nuxt/fonts', 'vuetify-nuxt-module', '@nuxt/eslint', '@pinia/nuxt', '@nuxtjs/i18n'],
 
@@ -52,7 +56,7 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    defaultLocale: 'en',
+    defaultLocale: 'fa',
     vueI18n: './i18n.config.ts',
   },
 })

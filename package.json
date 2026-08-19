@@ -13,22 +13,23 @@
   },
   "dependencies": {
     "@mdi/font": "7.4.47",
+    "@nuxtjs/i18n": "^10.2.3",
+    "@vuetify/v0": "^1.0.4",
     "nuxt": "^4.4.2",
+    "pinia": "^3.0.4",
     "vue": "^3.5.30",
     "vuetify": "^4.0.2",
-    "vuetify-nuxt-module": "^1.0.0-beta.3",
-    "pinia": "^3.0.4",
-    "@nuxtjs/i18n": "^10.2.3"
+    "vuetify-nuxt-module": "^1.0.0-beta.3"
   },
   "devDependencies": {
-    "@nuxt/fonts": "^0.14.0",
-    "@tailwindcss/postcss": "^4.2.1",
-    "sass": "^1.98.0",
-    "tailwindcss": "^4.2.1",
-    "eslint": "^9.39.4",
     "@nuxt/eslint": "^1.15.2",
-    "eslint-config-vuetify": "^4.3.4",
+    "@nuxt/fonts": "^0.14.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@tailwindcss/postcss": "^4.2.1",
     "@vuetify/mcp": "^0.5.0",
-    "@pinia/nuxt": "^0.11.3"
+    "eslint": "^9.39.4",
+    "eslint-config-vuetify": "^4.3.4",
+    "sass": "^1.98.0",
+    "tailwindcss": "^4.2.1"
   }
 }
