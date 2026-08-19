@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "releasing": {
+      "source": "vuetifyjs/0",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/releasing/SKILL.md",
+      "computedHash": "f6da6132e2fb6bbff77f21c9d326bdf2fdc429408e9b0daf2233f3b2bc9f44ba"
+    },
+    "vuetify0": {
+      "source": "vuetifyjs/0",
+      "sourceType": "github",
+      "skillPath": "skills/vuetify0/SKILL.md",
+      "computedHash": "fda3712e3b138ce16998eae8d27b4e67066c9593494e6a5c3c84bca42e7e8ca2"
+    }
+  }
+}
